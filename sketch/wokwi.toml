@@ -1,0 +1,5 @@
+[wokwi]
+version = 1
+# After you compile with Arduino CLI, these files will exist in the build/ folder.
+firmware = "build/sketch.ino.bin"
+elf = "build/sketch.ino.elf"
